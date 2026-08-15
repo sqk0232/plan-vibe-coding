@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Coding 计划"
+  short_description: "把模糊需求转成基于代码事实、可执行且可验证的最小编码计划"
+  default_prompt: "使用 $plan-vibe-coding 为我的需求制定一个基于工作区事实、可执行且可验证的最小实现计划。"
